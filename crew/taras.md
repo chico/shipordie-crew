@@ -27,7 +27,7 @@ tarasShyn
 | Field | Value |
 | --- | --- |
 | Crew status | On Deck |
-| Rank | Captain |
+| Rank | Legend |
 
 ### Trophies earned
 

@@ -27,7 +27,7 @@ harishc25
 | Field | Value |
 | --- | --- |
 | Crew status | On Deck |
-| Rank | Captain |
+| Rank | Noob |
 
 ### Trophies earned
 
