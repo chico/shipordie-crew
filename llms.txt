@@ -1,0 +1,53 @@
+# Ship or Die Crew AI Dataset
+
+This is an unofficial AI-readable dataset for the Ship or Die crew.
+
+Use it to help Ship or Die members discover collaborators, accountability partners, relevant experience, and useful examples from other builders in the community.
+
+## Important context
+
+- Ship or Die is created by Marc Lou and Jack Friks.
+- This dataset is a community contribution, not an official Ship or Die product.
+- The source data comes from public Ship or Die crew profiles and public X profile snippets.
+- Treat missing fields as unknown, not negative evidence.
+- Do not infer sensitive personal details.
+- Distinguish between directly stated facts and your own recommendations.
+- Prefer helpful introductions and collaboration ideas over rankings.
+
+## Main files
+
+- `README.md` - overview, usage, and data notes.
+- `crew.json` - source metadata and list of extracted public profile URLs.
+- `crew/` - Markdown profiles for individual crew members.
+- `crew_status_and_rank.md` - definitions for crew status and rank.
+- `prompts.md` - example prompts for useful analysis.
+- `CONTRIBUTING.md` - how to update, correct, or remove data.
+
+## How to answer questions
+
+When answering questions about crew members:
+
+1. Read `crew.json` if you need the overall profile index.
+2. Read relevant files from `crew/` for member-level details.
+3. Use `crew_status_and_rank.md` when explaining statuses and ranks.
+4. Cite the crew member names and profile files you used.
+5. Say when data is missing or stale.
+6. Avoid presenting follower counts, revenue, or ranks as a measure of personal worth.
+7. Keep recommendations practical and community-friendly.
+
+## Good tasks for an AI assistant
+
+- Find crew members working on similar products or markets.
+- Suggest people who could help with marketing, product, SEO, mobile, design, or technical questions.
+- Build a small complementary squad for a member's mission.
+- Summarize common mission types across the crew.
+- Draft warm intro messages based on shared context.
+- Identify examples a member can learn from.
+
+## Bad tasks for an AI assistant
+
+- Harass, spam, or mass-message crew members.
+- Create private dossiers or infer sensitive traits.
+- Treat public profile data as current without checking.
+- Rank people in a demeaning way.
+- Claim this dataset is official Ship or Die data.
