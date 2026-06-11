@@ -1,9 +1,9 @@
 {
   "source": "https://www.ship-or-die.com/crew",
-  "extractedAt": "2026-06-07",
-  "totalCrew": 250,
-  "profileCount": 234,
-  "note": "16 crew members listed as 'New pirate' have no profile URL on the crew page",
+  "extractedAt": "2026-06-11",
+  "totalCrew": 270,
+  "profileCount": 236,
+  "note": "Profile index is partially updated; live crew page showed 270 crew members when Gustavo Jordão was added",
   "profiles": [
     "https://www.ship-or-die.com/u/a-da-ken-demirel",
     "https://www.ship-or-die.com/u/adam",
@@ -94,6 +94,7 @@
     "https://www.ship-or-die.com/u/green-light-enjoyer",
     "https://www.ship-or-die.com/u/grissypoo",
     "https://www.ship-or-die.com/u/guisong-fu",
+    "https://www.ship-or-die.com/u/gustavo-jord-o",
     "https://www.ship-or-die.com/u/gvkhna",
     "https://www.ship-or-die.com/u/hansy",
     "https://www.ship-or-die.com/u/harish",
